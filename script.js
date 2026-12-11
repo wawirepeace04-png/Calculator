@@ -133,7 +133,6 @@ function chooseOperation(selectedOperator) {
 
 
 
-// CALCULATE RESULT
 
 
 function calculateResult() {
